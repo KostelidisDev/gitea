@@ -9,7 +9,7 @@ x-logging: &default-logging
 
 services:
   gitea:
-    image: docker.gitea.com/gitea:28.2.0
+    image: docker.gitea.com/gitea:28.3.0
     container_name: gitea
     restart: unless-stopped
     stop_grace_period: 30s
